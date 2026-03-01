@@ -1,0 +1,3 @@
+WAKE_WORD = "assistant"
+VOICE_RATE = 160
+USE_ONLINE_RECOGNITION = True
