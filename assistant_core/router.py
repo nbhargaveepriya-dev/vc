@@ -1,11 +1,11 @@
-from utils import get_time, get_date, get_joke, open_chrome, play_music, get_wikipedia_summary, stop_music
+from assistant_core.utils import get_time, get_date, get_joke, open_chrome, play_music, get_wikipedia_summary, stop_music
 
 class CommandRouter:
 
     def route(self, command):
         command = command.lower()
         if  "hi" in command or "hello" in command:
-            return "hi Boss"
+            return "HELOOOOO"
         if "joke" in command:
             return get_joke()
         
@@ -36,6 +36,5 @@ class CommandRouter:
             return open_chrome()
 
 
-
         else:
-            return "Sorry, I didn't understand that command."
+            return "Sorry, I didn't understand that command." 

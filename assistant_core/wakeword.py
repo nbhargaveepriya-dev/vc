@@ -1,4 +1,4 @@
-from config import WAKE_WORD
+from .config import WAKE_WORD
 
 
 class WakeWordDetector:

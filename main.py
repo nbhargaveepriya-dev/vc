@@ -1,7 +1,8 @@
-from listener import Listener
-from speaker import Speaker
-from router import CommandRouter
-from wakeword import WakeWordDetector
+from assistant_core.listener import Listener 
+from assistant_core.speaker import Speaker
+from assistant_core.router import CommandRouter
+from assistant_core.wakeword import WakeWordDetector
+
 import time
 
 
@@ -13,11 +14,11 @@ def main():
 
     is_active = True   # Assistant starts active
 
-    speaker.speak("Aye aye Captain!")
+    speaker.speak("hi there captian")
 
     try:
         while True:
-            text = listener.listen()
+            text = listener.listen() 
 
             if not text:
                 continue
@@ -34,7 +35,7 @@ def main():
                     break
 
                 # -------- SLEEP MODE --------
-                if command == "shutdown":
+                if command == "sleep":
                     is_active = False
                     speaker.speak("Going to sleep.")
                     continue
@@ -45,7 +46,7 @@ def main():
                     speaker.speak("whats up")
                     continue
 
-                # If asleep, ignore other commands
+                # If not active, only listen for double clap to wake up
                 if not is_active:
                     continue
 
