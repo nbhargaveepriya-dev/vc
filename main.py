@@ -1,8 +1,7 @@
-from assistant_core.listener import Listener 
-from assistant_core.speaker import Speaker
-from assistant_core.router import CommandRouter
-from assistant_core.wakeword import WakeWordDetector
-
+from .listener import Listener 
+from .speaker import Speaker
+from .router import CommandRouter
+from .wakeword import WakeWordDetector
 import time
 
 
